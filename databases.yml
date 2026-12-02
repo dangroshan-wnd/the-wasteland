@@ -10,7 +10,5 @@ cluster: dgdb
 databases:
   - name: captains_log
     folder: pj__captains-log
-  - name: career_page_snapshots
-    folder: pj__career-page-snapshots
   - name: fantasy_football
     folder: pj__fantasy-football-ingestion
